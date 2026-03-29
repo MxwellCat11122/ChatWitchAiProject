@@ -1,0 +1,84 @@
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #080a12;
+  background-image:
+    radial-gradient(ellipse at 20% 20%, rgba(0, 200, 150, 0.18) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 10%, rgba(0, 210, 245, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 60% 80%, rgba(180, 80, 255, 0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 10% 85%, rgba(255, 80, 0, 0.10) 0%, transparent 45%);
+  background-attachment: fixed;
+  animation: nebulaShift 20s ease-in-out infinite alternate;
+}
+
+@keyframes nebulaShift {
+  0% {
+    background-image:
+      radial-gradient(ellipse at 20% 20%, rgba(0, 200, 150, 0.18) 0%, transparent 55%),
+      radial-gradient(ellipse at 80% 10%, rgba(0, 210, 245, 0.15) 0%, transparent 50%),
+      radial-gradient(ellipse at 60% 80%, rgba(180, 80, 255, 0.12) 0%, transparent 50%),
+      radial-gradient(ellipse at 10% 85%, rgba(255, 80, 0, 0.10) 0%, transparent 45%);
+  }
+  50% {
+    background-image:
+      radial-gradient(ellipse at 70% 30%, rgba(0, 200, 150, 0.14) 0%, transparent 55%),
+      radial-gradient(ellipse at 15% 60%, rgba(0, 210, 245, 0.15) 0%, transparent 50%),
+      radial-gradient(ellipse at 85% 75%, rgba(180, 80, 255, 0.16) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 10%, rgba(255, 180, 0, 0.08) 0%, transparent 45%);
+  }
+  100% {
+    background-image:
+      radial-gradient(ellipse at 40% 70%, rgba(0, 200, 150, 0.16) 0%, transparent 55%),
+      radial-gradient(ellipse at 90% 40%, rgba(100, 60, 255, 0.14) 0%, transparent 50%),
+      radial-gradient(ellipse at 20% 15%, rgba(0, 210, 245, 0.13) 0%, transparent 50%),
+      radial-gradient(ellipse at 75% 90%, rgba(255, 80, 0, 0.09) 0%, transparent 45%);
+  }
+}
+
+html[data-theme='light'] body {
+  background-color: #eef0f8;
+  animation: nebulaShiftLight 20s ease-in-out infinite alternate;
+}
+
+@keyframes nebulaShiftLight {
+  0% {
+    background-image:
+      radial-gradient(ellipse at 20% 20%, rgba(0, 180, 130, 0.12) 0%, transparent 55%),
+      radial-gradient(ellipse at 80% 10%, rgba(0, 180, 220, 0.10) 0%, transparent 50%),
+      radial-gradient(ellipse at 60% 80%, rgba(150, 60, 220, 0.09) 0%, transparent 50%);
+  }
+  100% {
+    background-image:
+      radial-gradient(ellipse at 70% 60%, rgba(0, 180, 130, 0.10) 0%, transparent 55%),
+      radial-gradient(ellipse at 20% 80%, rgba(0, 180, 220, 0.11) 0%, transparent 50%),
+      radial-gradient(ellipse at 85% 20%, rgba(150, 60, 220, 0.10) 0%, transparent 50%);
+  }
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  transition: color 0.3s;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+html[data-theme='light'] .app {
+  color: #111111;
+  background-image: radial-gradient(circle, rgba(0,0,0,0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
